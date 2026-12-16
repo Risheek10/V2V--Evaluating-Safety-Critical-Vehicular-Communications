@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<additional><rerouter id="construction_reroute" edges="-1077014998#0"><interval begin="0.0" end="3600.0"><closingLaneReroute id="-1077014998#0_0" disallow="passenger" /></interval></rerouter><variableSpeedSign id="workzone_speed" lanes="-1077014998#0_1"><step time="0.0" speed="4.16" /></variableSpeedSign></additional>

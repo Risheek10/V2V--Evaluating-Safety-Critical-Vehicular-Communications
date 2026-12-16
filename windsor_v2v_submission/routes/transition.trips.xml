@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-09-30 22:26:46 by Eclipse SUMO duarouter Version 1.11.0
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/duarouterConfiguration.xsd">
+
+    <input>
+        <net-file value="maps/windsor_urban.net.xml"/>
+        <route-files value="routes/transition.trips.xml"/>
+    </input>
+
+    <output>
+        <output-file value="routes/transition.trips.xml.tmp"/>
+        <write-trips value="true"/>
+    </output>
+
+    <time>
+        <begin value="300"/>
+        <end value="600"/>
+    </time>
+
+    <report>
+        <no-warnings value="true"/>
+        <ignore-errors value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+</configuration>
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <trip id="car_dense_1" depart="300.80" from="-23778121#0" to="-23764409#3"/>
+    <trip id="car_dense_2" depart="301.60" from="23764409#9" to="23725094#5"/>
+    <trip id="car_dense_3" depart="302.40" from="459469184#2" to="-1506000840#1"/>
+    <trip id="car_dense_7" depart="305.60" from="23724992#3" to="1492876508#1"/>
+    <trip id="car_dense_8" depart="306.40" from="-23764409#2" to="23167194#6"/>
+    <trip id="car_dense_10" depart="308.00" from="29110639#14" to="23725213#2"/>
+    <trip id="car_dense_12" depart="309.60" from="785692169#0" to="-432968679#1"/>
+    <trip id="car_dense_13" depart="310.40" from="-1512818405#2" to="-161930812#0"/>
+    <trip id="car_dense_14" depart="311.20" from="432952958#20" to="23297329#10"/>
+    <trip id="car_dense_15" depart="312.00" from="29110639#17" to="23764409#16"/>
+    <trip id="car_dense_18" depart="314.40" from="37319544" to="23394551#0"/>
+    <trip id="car_dense_19" depart="315.20" from="432968787" to="161930944#5"/>
+    <trip id="car_dense_20" depart="316.00" from="23757907#5" to="-1449883178#7"/>
+    <trip id="car_dense_21" depart="316.80" from="-23764417#2" to="-26364569#8"/>
+    <trip id="car_dense_22" depart="317.60" from="-1461290165#0" to="-23764443#3"/>
+    <trip id="car_dense_23" depart="318.40" from="-161930861#13" to="-23778121#0"/>
+    <trip id="car_dense_28" depart="322.40" from="-23725116#0" to="23764409#15"/>
+    <trip id="car_dense_31" depart="324.80" from="1513515425#4" to="23725116#15"/>
+    <trip id="car_dense_32" depart="325.60" from="432952958#1" to="23778028#3"/>
+    <trip id="car_dense_33" depart="326.40" from="-23764443#10" to="-1384343770#8"/>
+    <trip id="car_dense_34" depart="327.20" from="-432951387#0" to="-23778081#3"/>
+    <trip id="car_dense_35" depart="328.00" from="-23764393#7" to="603548309#4"/>
+    <trip id="car_dense_36" depart="328.80" from="434250323#7" to="-373163786#5"/>
+    <trip id="car_dense_37" depart="329.60" from="23725020#0" to="-546536009"/>
+    <trip id="car_dense_39" depart="331.20" from="-23778081#3" to="-23764447#8"/>
+    <trip id="car_dense_40" depart="332.00" from="161930810#3" to="-23764451#9"/>
+    <trip id="car_dense_41" depart="332.80" from="23167156#4" to="459470346#5"/>
+    <trip id="car_dense_42" depart="333.60" from="-684956482#10" to="-23764409#12"/>
+    <trip id="car_dense_45" depart="336.00" from="-174002383#0" to="23417552#16"/>
+    <trip id="car_dense_50" depart="340.00" from="-1190826079#5" to="23764393#4"/>
+    <trip id="car_dense_51" depart="340.80" from="23725097#8" to="1461290164#11"/>
+    <trip id="car_dense_55" depart="344.00" from="434250323#5" to="-23764452#1"/>
+    <trip id="car_dense_58" depart="346.40" from="-31700160#1" to="23646605#6"/>
+    <trip id="car_dense_59" depart="347.20" from="23388743#3" to="-23646605#5"/>
+    <trip id="car_dense_60" depart="348.00" from="23764449#6" to="1461290164#6"/>
+    <trip id="car_dense_61" depart="348.80" from="23778028#2" to="1459853057#2"/>
+    <trip id="car_dense_63" depart="350.40" from="-1242789004#2" to="489011248#3"/>
+    <trip id="car_dense_64" depart="351.20" from="434261725#2" to="432951387#0"/>
+    <trip id="car_dense_66" depart="352.80" from="434261725#1" to="604652566#5"/>
+    <trip id="car_dense_68" depart="354.40" from="-1459853057#2" to="23764449#9"/>
+    <trip id="car_dense_69" depart="355.20" from="23764450#3" to="-23394488#11"/>
+    <trip id="car_dense_70" depart="356.00" from="1445763221#1" to="1506000840#0"/>
+    <trip id="car_dense_71" depart="356.80" from="-23778081#3" to="434250323#6"/>
+    <trip id="car_dense_73" depart="358.40" from="1461290165#0" to="23764409#17"/>
+    <trip id="car_dense_74" depart="359.20" from="-23757912#9" to="-346371192#2"/>
+    <trip id="car_dense_78" depart="362.40" from="-432968785#6" to="23167194#4"/>
+    <trip id="car_dense_79" depart="363.20" from="-23764443#2" to="-23764409#14"/>
+    <trip id="car_dense_82" depart="365.60" from="432968785#3" to="-1461290162#2"/>
+    <trip id="car_dense_83" depart="366.40" from="-23764445#6" to="23725080#8"/>
+    <trip id="car_dense_84" depart="367.20" from="-23764399#6" to="-23409150#0"/>
+    <trip id="car_dense_85" depart="368.00" from="513194034#2" to="161930861#17"/>
+    <trip id="car_dense_86" depart="368.80" from="1384343772#0" to="23778091#2"/>
+    <trip id="car_dense_87" depart="369.60" from="29110639#2" to="-23725273#3"/>
+    <trip id="car_dense_90" depart="372.00" from="23764409#1" to="23725088#6"/>
+    <trip id="car_dense_92" depart="373.60" from="-684956482#9" to="-432968679#8"/>
+    <trip id="car_dense_93" depart="374.40" from="432968787" to="-23764449#0"/>
+    <trip id="car_dense_96" depart="376.80" from="-23764449#9" to="476630371#2"/>
+    <trip id="car_dense_97" depart="377.60" from="1190826079#4" to="432969696#12"/>
+    <trip id="car_dense_99" depart="379.20" from="97897690#0" to="432951713#2"/>
+    <trip id="car_dense_101" depart="380.80" from="432952958#23" to="-23725020#2"/>
+    <trip id="car_dense_103" depart="382.40" from="-684956482#5" to="-1454474760#9"/>
+    <trip id="car_dense_105" depart="384.00" from="-23778081#3" to="23778091#10"/>
+    <trip id="car_dense_106" depart="384.80" from="1337644657#0" to="-8760491#0"/>
+    <trip id="car_dense_111" depart="388.80" from="1465708323#2" to="23764445#4"/>
+    <trip id="car_dense_112" depart="389.60" from="-1454474760#4" to="23167156#0"/>
+    <trip id="car_dense_115" depart="392.00" from="-1461290165#1" to="-23725144#3"/>
+    <trip id="car_dense_118" depart="394.40" from="459469184#1" to="-23764447#6"/>
+    <trip id="car_dense_120" depart="396.00" from="-8756990#0" to="219726220#1"/>
+    <trip id="car_dense_121" depart="396.80" from="1455243132#9" to="513194034#0"/>
+    <trip id="car_dense_122" depart="397.60" from="-23757938#15" to="23757938#2"/>
+    <trip id="car_dense_123" depart="398.40" from="-23764445#8" to="-603548309#0"/>
+    <trip id="car_dense_124" depart="399.20" from="23725088#2" to="-29110764#0"/>
+    <trip id="car_dense_125" depart="400.00" from="-432951387#2" to="23764447#13"/>
+    <trip id="car_dense_128" depart="402.40" from="-1461290162#7" to="-23764393#8"/>
+    <trip id="car_dense_129" depart="403.20" from="-23778081#3" to="513194033#1"/>
+    <trip id="car_dense_130" depart="404.00" from="435221755#1" to="435221755#3"/>
+    <trip id="car_dense_132" depart="405.60" from="426375300#2" to="23757907#5"/>
+    <trip id="car_dense_137" depart="409.60" from="-23409150#11" to="-23167174#0"/>
+    <trip id="car_dense_138" depart="410.40" from="-161930944#0" to="1512818404#5"/>
+    <trip id="car_dense_139" depart="411.20" from="-23778091#3" to="23297329#13"/>
+    <trip id="car_dense_140" depart="412.00" from="23757938#3" to="-23757938#10"/>
+    <trip id="car_dense_142" depart="413.60" from="1449883178#0" to="459472365#20"/>
+    <trip id="car_dense_143" depart="414.40" from="432952958#17" to="-1512818405#2"/>
+    <trip id="car_dense_147" depart="417.60" from="23764417#2" to="1512818404#10"/>
+    <trip id="car_dense_151" depart="420.80" from="432951124#0" to="203319381#1"/>
+    <trip id="car_dense_153" depart="422.40" from="-373163786#0" to="459470346#8"/>
+    <trip id="car_dense_154" depart="423.20" from="26364569#10" to="432969696#10"/>
+    <trip id="car_dense_155" depart="424.00" from="459470346#2" to="-23764393#1"/>
+    <trip id="car_dense_156" depart="424.80" from="-23764449#8" to="-161930861#17"/>
+    <trip id="car_dense_158" depart="426.40" from="-785222850#1" to="23409150#13"/>
+    <trip id="car_dense_161" depart="428.80" from="29110648#1" to="435221755#8"/>
+    <trip id="car_dense_162" depart="429.60" from="-1384343770#14" to="23764414#5"/>
+    <trip id="car_dense_163" depart="430.40" from="-432968679#1" to="513194032#1"/>
+    <trip id="car_dense_164" depart="431.20" from="26364569#8" to="432969696#19"/>
+    <trip id="car_dense_165" depart="432.00" from="29110648#1" to="-23778081#0"/>
+    <trip id="car_dense_166" depart="432.80" from="23778091#2" to="-161930944#2"/>
+    <trip id="car_dense_167" depart="433.60" from="432969696#7" to="432968788#1"/>
+    <trip id="car_dense_170" depart="436.00" from="26364569#0" to="-23764414#4"/>
+    <trip id="car_dense_172" depart="437.60" from="-432952958#24" to="432969696#19"/>
+    <trip id="car_dense_176" depart="440.80" from="546536009" to="-23167156#4"/>
+    <trip id="car_dense_178" depart="442.40" from="786995002#0" to="-23778028#1"/>
+    <trip id="car_dense_180" depart="444.00" from="23764409#0" to="-373163786#2"/>
+    <trip id="car_dense_181" depart="444.80" from="23297329#6" to="1454474760#0"/>
+    <trip id="car_dense_182" depart="445.60" from="-489011248#2" to="161930944#3"/>
+    <trip id="car_dense_185" depart="448.00" from="1461290164#8" to="23764393#1"/>
+    <trip id="car_dense_186" depart="448.80" from="23764443#1" to="23725088#10"/>
+    <trip id="car_dense_187" depart="449.60" from="-459469184#0" to="-1461290162#0"/>
+    <trip id="car_dense_188" depart="450.40" from="23725080#1" to="-432952958#18"/>
+    <trip id="car_dense_191" depart="452.80" from="-373163786#2" to="-786995010#0"/>
+    <trip id="car_dense_192" depart="453.60" from="-684956482#9" to="-29110639#5"/>
+    <trip id="car_dense_194" depart="455.20" from="598775321#2" to="23725094#6"/>
+    <trip id="car_dense_199" depart="459.20" from="23725017#0" to="1384343770#16"/>
+    <trip id="car_dense_200" depart="460.00" from="1190826079#2" to="-23764399#1"/>
+    <trip id="car_dense_202" depart="461.60" from="26364569#10" to="-23725041#0"/>
+    <trip id="car_dense_203" depart="462.40" from="-1501506635#4" to="1454474760#9"/>
+    <trip id="car_dense_206" depart="464.80" from="23725088#5" to="-23764409#6"/>
+    <trip id="car_dense_208" depart="466.40" from="-23764448#0" to="1384343773#1"/>
+    <trip id="car_dense_209" depart="467.20" from="432952958#4" to="-1461290162#7"/>
+    <trip id="car_dense_214" depart="471.20" from="23764445#4" to="23764451#7"/>
+    <trip id="car_dense_216" depart="472.80" from="-23725116#5" to="785692169#0"/>
+    <trip id="car_dense_218" depart="474.40" from="-23764449#7" to="432968679#1"/>
+    <trip id="car_dense_222" depart="477.60" from="459469184#11" to="23394488#11"/>
+    <trip id="car_dense_223" depart="478.40" from="23757938#7" to="1450739553#5"/>
+    <trip id="car_dense_224" depart="479.20" from="421879268#2" to="1501506635#4"/>
+    <trip id="car_dense_225" depart="480.00" from="459470346#13" to="23764443#9"/>
+    <trip id="car_dense_226" depart="480.80" from="1384343773#1" to="-23764451#11"/>
+    <trip id="car_dense_228" depart="482.40" from="23764450#3" to="1455243132#3"/>
+    <trip id="car_dense_230" depart="484.00" from="-1461290164#4" to="-26364569#16"/>
+    <trip id="car_dense_231" depart="484.80" from="-23778091#2" to="-432951124#1"/>
+    <trip id="car_dense_233" depart="486.40" from="-23764443#5" to="23725138#3"/>
+    <trip id="car_dense_235" depart="488.00" from="-785692169#2" to="1465708323#0"/>
+    <trip id="car_dense_238" depart="490.40" from="23167156#2" to="23725144#0"/>
+    <trip id="car_dense_239" depart="491.20" from="432968784#1" to="23764450#9"/>
+    <trip id="car_dense_240" depart="492.00" from="-459472366#8" to="-1077014998#5"/>
+    <trip id="car_dense_241" depart="492.80" from="-434250323#2" to="23764447#5"/>
+    <trip id="car_dense_242" depart="493.60" from="432968679#3" to="684956482#8"/>
+    <trip id="car_dense_244" depart="495.20" from="1501506635#2" to="23297329#1"/>
+    <trip id="car_dense_245" depart="496.00" from="-23764409#2" to="-23764409#12"/>
+    <trip id="car_dense_247" depart="497.60" from="-432968785#1" to="23725097#2"/>
+    <trip id="car_dense_249" depart="499.20" from="1384343770#24" to="-23394488#1"/>
+    <trip id="car_dense_250" depart="500.00" from="23409150#5" to="-1384343770#2"/>
+    <trip id="car_dense_253" depart="502.40" from="-23409150#2" to="1384343770#0"/>
+    <trip id="car_dense_254" depart="503.20" from="-1450741092#0" to="-459472364"/>
+    <trip id="car_dense_255" depart="504.00" from="-23764393#9" to="-432952958#1"/>
+    <trip id="car_dense_257" depart="505.60" from="23764445#7" to="432951387#1"/>
+    <trip id="car_dense_258" depart="506.40" from="-23764450#3" to="-1492876508#1"/>
+    <trip id="car_dense_259" depart="507.20" from="-1242789004#2" to="1461290164#7"/>
+    <trip id="car_dense_260" depart="508.00" from="97897690#1" to="-432969696#2"/>
+    <trip id="car_dense_261" depart="508.80" from="23724992#4" to="23778090#2"/>
+    <trip id="car_dense_262" depart="509.60" from="23724992#8" to="23764447#7"/>
+    <trip id="car_dense_265" depart="512.00" from="-23297329#5" to="23725088#0"/>
+    <trip id="car_dense_266" depart="512.80" from="161930826#1" to="-23764409#0"/>
+    <trip id="car_dense_267" depart="513.60" from="23725273#0" to="23764451#10"/>
+    <trip id="car_dense_268" depart="514.40" from="-23725020#6" to="23297329#5"/>
+    <trip id="car_dense_269" depart="515.20" from="23764445#12" to="-23167156#2"/>
+    <trip id="car_dense_271" depart="516.80" from="-161930944#2" to="-1384343770#17"/>
+    <trip id="car_dense_272" depart="517.60" from="-421879271#1" to="23725094#6"/>
+    <trip id="car_dense_273" depart="518.40" from="785692170#0" to="-603548309#2"/>
+    <trip id="car_dense_276" depart="520.80" from="-161930861#15" to="23777964#1"/>
+    <trip id="car_dense_279" depart="523.20" from="23778081#8" to="-432969696#13"/>
+    <trip id="car_dense_282" depart="525.60" from="432952958#3" to="373163786#1"/>
+    <trip id="car_dense_283" depart="526.40" from="-161930861#6" to="786994999#0"/>
+    <trip id="car_dense_284" depart="527.20" from="23646605#16" to="426375300#2"/>
+    <trip id="car_dense_286" depart="528.80" from="23764409#20" to="786995010#3"/>
+    <trip id="car_dense_287" depart="529.60" from="-23778090#6" to="29110762#0"/>
+    <trip id="car_dense_290" depart="532.00" from="-23778090#2" to="432968680"/>
+    <trip id="car_dense_291" depart="532.80" from="421879270#0" to="-1506000840#0"/>
+    <trip id="car_dense_292" depart="533.60" from="435221755#2" to="-23764447#12"/>
+    <trip id="car_dense_295" depart="536.00" from="432952958#7" to="-23725138#0"/>
+    <trip id="car_dense_296" depart="536.80" from="-23764399#1" to="26364569#5"/>
+    <trip id="car_dense_297" depart="537.60" from="-432968788#3" to="435221755#6"/>
+    <trip id="car_dense_298" depart="538.40" from="23725273#4" to="-23778091#6"/>
+    <trip id="car_dense_299" depart="539.20" from="-1190826079#2" to="604652566#8"/>
+    <trip id="car_dense_300" depart="540.00" from="-1505928633#0" to="23764393#3"/>
+    <trip id="car_dense_302" depart="541.60" from="23725122#4" to="23703502#0"/>
+    <trip id="car_dense_304" depart="543.20" from="-1513515425#0" to="-23764409#18"/>
+    <trip id="car_dense_306" depart="544.80" from="203319381#0" to="1384343771#2"/>
+    <trip id="car_dense_308" depart="546.40" from="23764443#9" to="-432952958#19"/>
+    <trip id="car_dense_311" depart="548.80" from="-23757907#5" to="-23250850#6"/>
+    <trip id="car_dense_312" depart="549.60" from="1461290164#12" to="23764450#11"/>
+    <trip id="car_dense_313" depart="550.40" from="-23725144#1" to="-23764406#0"/>
+    <trip id="car_dense_316" depart="552.80" from="-26364569#17" to="-161930861#11"/>
+    <trip id="car_dense_319" depart="555.20" from="1461290164#0" to="-23778091#10"/>
+    <trip id="car_dense_321" depart="556.80" from="23725213#0" to="-23297329#8"/>
+    <trip id="car_dense_323" depart="558.40" from="432969696#8" to="161930861#7"/>
+    <trip id="car_dense_326" depart="560.80" from="598775321#3" to="1445763223#4"/>
+    <trip id="car_dense_329" depart="563.20" from="-1450741092#6" to="-23646605#15"/>
+    <trip id="car_dense_332" depart="565.60" from="23764450#1" to="23297329#3"/>
+    <trip id="car_dense_333" depart="566.40" from="23778121#0" to="-23764409#9"/>
+    <trip id="car_dense_335" depart="568.00" from="1190826079#3" to="432969696#1"/>
+    <trip id="car_dense_338" depart="570.40" from="23764414#8" to="604652566#7"/>
+    <trip id="car_dense_341" depart="572.80" from="-23725116#15" to="-1461290164#10"/>
+    <trip id="car_dense_342" depart="573.60" from="-106414517#2" to="120444578#6"/>
+    <trip id="car_dense_346" depart="576.80" from="23725116#6" to="476630371#3"/>
+    <trip id="car_dense_348" depart="578.40" from="23725020#8" to="513194033#2"/>
+    <trip id="car_dense_350" depart="580.00" from="23716838#3" to="459472365#9"/>
+    <trip id="car_dense_351" depart="580.80" from="373163786#1" to="-1461290162#3"/>
+    <trip id="car_dense_353" depart="582.40" from="23764445#14" to="161930861#12"/>
+    <trip id="car_dense_354" depart="583.20" from="-29110639#11" to="-23297329#3"/>
+    <trip id="car_dense_355" depart="584.00" from="23725122#0" to="23725273#2"/>
+    <trip id="car_dense_359" depart="587.20" from="-432952958#10" to="-23764449#3"/>
+    <trip id="car_dense_360" depart="588.00" from="-1512818404#8" to="786995000#0"/>
+    <trip id="car_dense_361" depart="588.80" from="432951125" to="161930944#0"/>
+    <trip id="car_dense_362" depart="589.60" from="684956482#2" to="97897690#0"/>
+    <trip id="car_dense_363" depart="590.40" from="23725088#3" to="-23778081#7"/>
+    <trip id="car_dense_364" depart="591.20" from="-1447622575#1" to="23764448#2"/>
+    <trip id="car_dense_365" depart="592.00" from="1384343770#8" to="23724992#7"/>
+    <trip id="car_dense_369" depart="595.20" from="-432969696#4" to="-432952958#24"/>
+    <trip id="car_dense_370" depart="596.00" from="23725088#1" to="432968787"/>
+    <trip id="car_dense_371" depart="596.80" from="-432952958#5" to="23725138#2"/>
+    <trip id="car_dense_372" depart="597.60" from="-29110639#10" to="604652566#10"/>
+    <trip id="car_dense_373" depart="598.40" from="29110764#2" to="1506000840#0"/>
+</routes>

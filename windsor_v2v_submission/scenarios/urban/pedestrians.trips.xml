@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-10-22 03:27:59 by Eclipse SUMO duarouter Version 1.11.0
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/duarouterConfiguration.xsd">
+
+    <input>
+        <net-file value="maps/windsor_urban.net.xml"/>
+        <route-files value="scenarios/urban/pedestrians.trips.xml"/>
+    </input>
+
+    <output>
+        <output-file value="scenarios/urban/pedestrians.trips.xml.tmp"/>
+        <write-trips value="true"/>
+    </output>
+
+    <time>
+        <begin value="0"/>
+        <end value="300"/>
+    </time>
+
+    <report>
+        <no-warnings value="true"/>
+        <ignore-errors value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+</configuration>
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <person id="1" depart="1.50">
+        <personTrip from="-23764409#2" to="-1513515425#5" walkFactor="0.75"/>
+    </person>
+    <person id="2" depart="3.00">
+        <personTrip from="1497480017#1" to="1461290216#1" walkFactor="0.75"/>
+    </person>
+    <person id="5" depart="7.50">
+        <personTrip from="-1506000923#2" to="1437105871#1" walkFactor="0.75"/>
+    </person>
+    <person id="7" depart="10.50">
+        <personTrip from="1457174947#1" to="1450352701#0" walkFactor="0.75"/>
+    </person>
+    <person id="8" depart="12.00">
+        <personTrip from="-1512818404#5" to="1455277637#0" walkFactor="0.75"/>
+    </person>
+    <person id="9" depart="13.50">
+        <personTrip from="1546103417" to="-1072776904#2" walkFactor="0.75"/>
+    </person>
+    <person id="10" depart="15.00">
+        <personTrip from="1545436592#3" to="1481212683#0" walkFactor="0.75"/>
+    </person>
+    <person id="12" depart="18.00">
+        <personTrip from="785221739#1" to="-489011275#1" walkFactor="0.75"/>
+    </person>
+    <person id="14" depart="21.00">
+        <personTrip from="23725273#2" to="1456112652#1" walkFactor="0.75"/>
+    </person>
+    <person id="19" depart="28.50">
+        <personTrip from="23764445#2" to="1455271619#1" walkFactor="0.75"/>
+    </person>
+    <person id="20" depart="30.00">
+        <personTrip from="1492888123#1" to="-1390796936#1" walkFactor="0.75"/>
+    </person>
+    <person id="21" depart="31.50">
+        <personTrip from="-1513547127" to="-23778091#1" walkFactor="0.75"/>
+    </person>
+    <person id="23" depart="34.50">
+        <personTrip from="-1455243132#3" to="-23764443#8" walkFactor="0.75"/>
+    </person>
+    <person id="25" depart="37.50">
+        <personTrip from="-785443762#0" to="-1499084812#0" walkFactor="0.75"/>
+    </person>
+    <person id="28" depart="42.00">
+        <personTrip from="-1492888102#1" to="1497479928" walkFactor="0.75"/>
+    </person>
+    <person id="32" depart="48.00">
+        <personTrip from="23725097#6" to="1513515415#1" walkFactor="0.75"/>
+    </person>
+    <person id="33" depart="49.50">
+        <personTrip from="-1513547141" to="-1333355065#0" walkFactor="0.75"/>
+    </person>
+    <person id="35" depart="52.50">
+        <personTrip from="-1506000841#0" to="684956482#8" walkFactor="0.75"/>
+    </person>
+    <person id="38" depart="57.00">
+        <personTrip from="459469184#7" to="1390804405#6" walkFactor="0.75"/>
+    </person>
+    <person id="41" depart="61.50">
+        <personTrip from="1455271658#0" to="432951124#1" walkFactor="0.75"/>
+    </person>
+    <person id="49" depart="73.50">
+        <personTrip from="785443759#2" to="23764443#9" walkFactor="0.75"/>
+    </person>
+    <person id="52" depart="78.00">
+        <personTrip from="-23757912#13" to="1456968054#0" walkFactor="0.75"/>
+    </person>
+    <person id="54" depart="81.00">
+        <personTrip from="1390779208#1" to="785221730" walkFactor="0.75"/>
+    </person>
+    <person id="55" depart="82.50">
+        <personTrip from="257129699#0" to="-23725138#3" walkFactor="0.75"/>
+    </person>
+    <person id="56" depart="84.00">
+        <personTrip from="1437104736#0" to="-1497162174" walkFactor="0.75"/>
+    </person>
+    <person id="57" depart="85.50">
+        <personTrip from="455589246#3" to="23778028#2" walkFactor="0.75"/>
+    </person>
+    <person id="58" depart="87.00">
+        <personTrip from="-31700160#2" to="1456968034#0" walkFactor="0.75"/>
+    </person>
+    <person id="59" depart="88.50">
+        <personTrip from="1456112681#0" to="-1461290204#1" walkFactor="0.75"/>
+    </person>
+    <person id="62" depart="93.00">
+        <personTrip from="-1013868593#6" to="-434261711#3" walkFactor="0.75"/>
+    </person>
+    <person id="63" depart="94.50">
+        <personTrip from="-1150287406#3" to="491331572#2" walkFactor="0.75"/>
+    </person>
+    <person id="65" depart="97.50">
+        <personTrip from="-375101713#5" to="-1436595515#0" walkFactor="0.75"/>
+    </person>
+    <person id="67" depart="100.50">
+        <personTrip from="-1450724723" to="1436964177#0" walkFactor="0.75"/>
+    </person>
+    <person id="68" depart="102.00">
+        <personTrip from="-1437105868#1" to="1506000870#1" walkFactor="0.75"/>
+    </person>
+    <person id="71" depart="106.50">
+        <personTrip from="-23725273#3" to="23778090#6" walkFactor="0.75"/>
+    </person>
+    <person id="74" depart="111.00">
+        <personTrip from="-1497780669" to="-382501046" walkFactor="0.75"/>
+    </person>
+    <person id="76" depart="114.00">
+        <personTrip from="1274925279#5" to="1437112265#0" walkFactor="0.75"/>
+    </person>
+    <person id="77" depart="115.50">
+        <personTrip from="-1456112757#1" to="-1513515438" walkFactor="0.75"/>
+    </person>
+    <person id="79" depart="118.50">
+        <personTrip from="-1513547155" to="-1512818404#3" walkFactor="0.75"/>
+    </person>
+    <person id="81" depart="121.50">
+        <personTrip from="-1513547138#1" to="432969696#16" walkFactor="0.75"/>
+    </person>
+    <person id="82" depart="123.00">
+        <personTrip from="23764417#3" to="-1437107753#1" walkFactor="0.75"/>
+    </person>
+    <person id="83" depart="124.50">
+        <personTrip from="-1528239843#0" to="1461290170#1" walkFactor="0.75"/>
+    </person>
+    <person id="86" depart="129.00">
+        <personTrip from="1436595039#6" to="1513547133#1" walkFactor="0.75"/>
+    </person>
+    <person id="90" depart="135.00">
+        <personTrip from="1497479928" to="1461290195#0" walkFactor="0.75"/>
+    </person>
+    <person id="91" depart="136.50">
+        <personTrip from="785758046" to="-1455243120#0" walkFactor="0.75"/>
+    </person>
+    <person id="92" depart="138.00">
+        <personTrip from="1085146038" to="-491331572#3" walkFactor="0.75"/>
+    </person>
+    <person id="94" depart="141.00">
+        <personTrip from="-1497479935" to="1384343770#25" walkFactor="0.75"/>
+    </person>
+    <person id="100" depart="150.00">
+        <personTrip from="785443748#1" to="489011275#0" walkFactor="0.75"/>
+    </person>
+    <person id="103" depart="154.50">
+        <personTrip from="1072779528" to="-1436596128#0" walkFactor="0.75"/>
+    </person>
+    <person id="104" depart="156.00">
+        <personTrip from="-785747200#2" to="786103360#2" walkFactor="0.75"/>
+    </person>
+    <person id="109" depart="163.50">
+        <personTrip from="-1465111771#0" to="-29110639#5" walkFactor="0.75"/>
+    </person>
+    <person id="110" depart="165.00">
+        <personTrip from="785425574" to="1455271632#0" walkFactor="0.75"/>
+    </person>
+    <person id="112" depart="168.00">
+        <personTrip from="-1436595502#0" to="1455271656#0" walkFactor="0.75"/>
+    </person>
+    <person id="114" depart="171.00">
+        <personTrip from="-1465163194#1" to="785221761" walkFactor="0.75"/>
+    </person>
+    <person id="116" depart="174.00">
+        <personTrip from="1455277665#1" to="1461290208#0" walkFactor="0.75"/>
+    </person>
+    <person id="117" depart="175.50">
+        <personTrip from="-1513547206#1" to="-1456112750" walkFactor="0.75"/>
+    </person>
+    <person id="119" depart="178.50">
+        <personTrip from="1455277661#1" to="1456112758#0" walkFactor="0.75"/>
+    </person>
+    <person id="122" depart="183.00">
+        <personTrip from="-1497887420#1" to="1497162180" walkFactor="0.75"/>
+    </person>
+    <person id="124" depart="186.00">
+        <personTrip from="1461290186#0" to="-31703489#1" walkFactor="0.75"/>
+    </person>
+    <person id="125" depart="187.50">
+        <personTrip from="-432952958#10" to="1499084793#0" walkFactor="0.75"/>
+    </person>
+    <person id="126" depart="189.00">
+        <personTrip from="-1437110056#1" to="1390804403" walkFactor="0.75"/>
+    </person>
+    <person id="127" depart="190.50">
+        <personTrip from="8765404#2" to="8760491#1" walkFactor="0.75"/>
+    </person>
+    <person id="128" depart="192.00">
+        <personTrip from="-1445763221#1" to="-1506000857#0" walkFactor="0.75"/>
+    </person>
+    <person id="130" depart="195.00">
+        <personTrip from="29110764#0" to="29110639#15" walkFactor="0.75"/>
+    </person>
+    <person id="131" depart="196.50">
+        <personTrip from="-785443756#5" to="-1465163201" walkFactor="0.75"/>
+    </person>
+    <person id="133" depart="199.50">
+        <personTrip from="1456112696#1" to="786995002#1" walkFactor="0.75"/>
+    </person>
+    <person id="135" depart="202.50">
+        <personTrip from="174002383#2" to="-31702701#2" walkFactor="0.75"/>
+    </person>
+    <person id="136" depart="204.00">
+        <personTrip from="1460852401#0" to="603548309#6" walkFactor="0.75"/>
+    </person>
+    <person id="139" depart="208.50">
+        <personTrip from="-23764393#5" to="1456112660" walkFactor="0.75"/>
+    </person>
+    <person id="140" depart="210.00">
+        <personTrip from="1497162205" to="-1497780722#1" walkFactor="0.75"/>
+    </person>
+    <person id="154" depart="231.00">
+        <personTrip from="1513547211#0" to="23764443#8" walkFactor="0.75"/>
+    </person>
+    <person id="155" depart="232.50">
+        <personTrip from="432951713#0" to="-1501506635#4" walkFactor="0.75"/>
+    </person>
+    <person id="160" depart="240.00">
+        <personTrip from="23764449#5" to="785692171#1" walkFactor="0.75"/>
+    </person>
+    <person id="162" depart="243.00">
+        <personTrip from="-1242789004#0" to="1497480018" walkFactor="0.75"/>
+    </person>
+    <person id="163" depart="244.50">
+        <personTrip from="-483453869#1" to="491331607#1" walkFactor="0.75"/>
+    </person>
+    <person id="164" depart="246.00">
+        <personTrip from="1528239844#1" to="23764449#1" walkFactor="0.75"/>
+    </person>
+    <person id="166" depart="249.00">
+        <personTrip from="1513547152" to="-1455277651" walkFactor="0.75"/>
+    </person>
+    <person id="167" depart="250.50">
+        <personTrip from="23778090#4" to="23764414#1" walkFactor="0.75"/>
+    </person>
+    <person id="168" depart="252.00">
+        <personTrip from="-1513515415#0" to="161930944#3" walkFactor="0.75"/>
+    </person>
+    <person id="170" depart="255.00">
+        <personTrip from="1513547206#1" to="-1513547123#0" walkFactor="0.75"/>
+    </person>
+    <person id="172" depart="258.00">
+        <personTrip from="-459469184#11" to="23764449#3" walkFactor="0.75"/>
+    </person>
+    <person id="173" depart="259.50">
+        <personTrip from="785425560#2" to="-23764445#3" walkFactor="0.75"/>
+    </person>
+    <person id="176" depart="264.00">
+        <personTrip from="604652566#1" to="-1456112676" walkFactor="0.75"/>
+    </person>
+    <person id="177" depart="265.50">
+        <personTrip from="785443756#4" to="-1497162173" walkFactor="0.75"/>
+    </person>
+    <person id="180" depart="270.00">
+        <personTrip from="1497479923#1" to="-421879271#0" walkFactor="0.75"/>
+    </person>
+    <person id="181" depart="271.50">
+        <personTrip from="1456112668#0" to="1437108221#2" walkFactor="0.75"/>
+    </person>
+    <person id="182" depart="273.00">
+        <personTrip from="-786995019" to="1455271613#0" walkFactor="0.75"/>
+    </person>
+    <person id="184" depart="276.00">
+        <personTrip from="-1050446122" to="489011265#4" walkFactor="0.75"/>
+    </person>
+    <person id="186" depart="279.00">
+        <personTrip from="1497752321" to="1461290181#0" walkFactor="0.75"/>
+    </person>
+    <person id="187" depart="280.50">
+        <personTrip from="-785425551#0" to="-1437107085#0" walkFactor="0.75"/>
+    </person>
+    <person id="188" depart="282.00">
+        <personTrip from="1460852406#1" to="-459470346#3" walkFactor="0.75"/>
+    </person>
+    <person id="189" depart="283.50">
+        <personTrip from="-426375300#0" to="23757907#10" walkFactor="0.75"/>
+    </person>
+    <person id="190" depart="285.00">
+        <personTrip from="1497162240" to="-31703489#5" walkFactor="0.75"/>
+    </person>
+    <person id="191" depart="286.50">
+        <personTrip from="-376127291#14" to="1095985183#0" walkFactor="0.75"/>
+    </person>
+    <person id="195" depart="292.50">
+        <personTrip from="432968680" to="1456112722" walkFactor="0.75"/>
+    </person>
+    <person id="196" depart="294.00">
+        <personTrip from="-31705211#1" to="1450724719#1" walkFactor="0.75"/>
+    </person>
+    <person id="198" depart="297.00">
+        <personTrip from="1190826080#5" to="1455271637" walkFactor="0.75"/>
+    </person>
+    <person id="199" depart="298.50">
+        <personTrip from="1459862402#3" to="1420615892#1" walkFactor="0.75"/>
+    </person>
+</routes>
